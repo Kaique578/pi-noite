@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon"
+        href="data:image/svg+xml,&#60;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'&#62;&#60;text x='0' y='14' font-size='16'&#62;&#128693;&#60;/text&#62;&#60;/svg&#62;"
+        type="image/svg+xml">
+</head>
+
+<body>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Nome do site -->
+            <a class="navbar-brand fw-bold" href="index.html">🚴 BikeStore</a>
+
+            <!-- Botão para mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto flex-row">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-2"></i>Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">
+                            <i class="bi bi-bicycle me-2"></i>Catálogo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrinho.html">
+                            <i class="bi bi-cart me-2"></i>Carrinho
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">
+                            <i class="bi bi-telephone me-2"></i>Suporte
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="">
+        <div class="container mt-5">
+            <div class="row">
+
+                <!-- IMAGENS -->
+                <div class="col-md-6">
+                    <div class="img-container">
+
+                        <span class="badge-custom promo">Promoção</span>
+                        <span class="badge-desconto">-27%</span>
+
+                        <div class="zoom-container">
+                            <img id="imgPrincipal" src="images/Paginas-Single/IMG-Mountain Bike 1.jpg"
+                                class="img-fluid mb-3">
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 1.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 2.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 3.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 4.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 5.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 6.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-Mountain Bike 7.jpg" class="miniatura">
+                    </div>
+                </div>
+
+                <!-- INFORMAÇÕES -->
+                <div class="col-md-6">
+                    <h2>Bicicleta Scott Spark RC Comp Sram 2026</h2>
+                    <p class="text-muted">Ideal para trilhas e aventuras</p>
+
+                    <!-- PREÇO -->
+                    <div class="preco-box mb-3">
+                        <span class="preco-antigo">R$ 8.200,00</span>
+                        <h3 class="preco">R$ 6.000,00</h3>
+                    </div>
+                    <div class="parcelamento">
+                        💳 Em até 10x de R$ 600,00 sem juros <br>
+                        <small style="padding: 23px;">ou R$ 5.700,00 à vista (5% de desconto)</small>
+                    </div>
+                    <div class="frete-box">
+                        🚚 Frete grátis para todo o Brasil <br>
+                        <small style="padding: 35px;">Entrega entre 5 a 10 dias úteis</small>
+                    </div>
+
+                    <div class="garantia-box mt-3">
+                        🛡️ <strong>Garantia de 12 meses</strong>
+                        <ul class="mb-0 mt-2">
+                            <li>✔ Contra defeitos de fabricação</li>
+                            <li>✔ Suporte especializado</li>
+                            <li>✔ Assistência garantida</li>
+                        </ul>
+                    </div>
+
+                    <hr>
+
+                    <!-- DESCRIÇÃO -->
+                    <p style="text-align: center;">
+                        A Mountain Bike foi projetada para oferecer desempenho máximo em trilhas.
+                        Possui suspensão de alta qualidade, quadro leve e resistência superior.
+                    </p>
+
+                    <!-- BOTÕES -->
+                    <button class="btn btn-success w-100 mb-2 add-carrinho"
+                        data-nome="Bicicleta Scott Spark RC Comp Sram 2026" data-preco="6000">
+                        Adicionar ao Carrinho
+                    </button>
+
+                    <button class="btn btn-dark w-100">
+                        Comprar Agora
+                    </button>
+
+                </div>
+
+            </div>
+            <!-- ESPECIFICAÇÕES -->
+            <hr>
+            <div class="detalhes-produto mt-5">
+
+                <!-- DESCRIÇÃO -->
+                <h4 style="color: black;">Descrição do Produto</h4>
+                <h6 style="font-weight: bold; text-align: center;">BICICLETA SCOTT SPARK RC COMP</h6>
+                <p style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                    A Scott Spark RC Comp é uma mountain bike full suspension pensada para quem busca alto desempenho no
+                    cross country, unindo leveza, eficiência e visual moderno. Seu quadro em carbono oferece excelente
+                    resposta nas pedaladas, com geometria equilibrada que garante agilidade em subidas, estabilidade em
+                    descidas e controle total em trilhas rápidas. O sistema de suspensão integrado proporciona conforto
+                    e tração superiores, permitindo enfrentar terrenos variados com muito mais confiança e fluidez.
+                </p>
+
+                <hr>
+
+                <h6 style="font-weight: bold; text-align: center;">ENFRENTANDO TERRENOS VARIADOS COM MUITO MAIS
+                    CONFIANÇA</h6>
+                <p style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                    Equipada com componentes confiáveis e atuais, a Spark RC Comp entrega trocas de marcha precisas,
+                    frenagem segura e ótimo rendimento em provas, treinos intensos ou longos pedais. As rodas 29” com
+                    pneus largos garantem rolagem rápida e excelente aderência, enquanto os componentes Syncros
+                    completam o conjunto com ergonomia e durabilidade. É uma bicicleta ideal para ciclistas que querem
+                    evoluir no XC, competir ou simplesmente pedalar forte com uma máquina moderna, leve e extremamente
+                    eficiente.
+                </p>
+
+                <hr>
+
+                <!-- DESTAQUES -->
+                <h6 style="font-weight: bold; text-align: center;">DESTAQUES DA SPARK RC COMP</h6>
+                <ul class="lista-destaques">
+                    <li><strong>✅Quadro em carbono:</strong>
+                        <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            leve, rígido e eficiente para XC
+                        </span>
+                    </li>
+
+                    <li><strong>✅Suspensão total integrada:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            mais conforto e tração nas trilhas
+                        </span>
+                    </li>
+
+                    <li><strong>✅Sistema TwinLoc:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            ajuste rápido da suspensão no guidão
+                        </span>
+                    </li>
+
+                    <li><strong>✅Transmissão SRAM Eagle:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            trocas precisas e confiáveis
+                        </span>
+                    </li>
+
+                    <li><strong>✅Freios a disco hidráulicos:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            controle seguro em qualquer terreno
+                        </span>
+                    </li>
+
+                    <li><strong>✅Rodas 29” tubeless ready:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            melhor rolagem e aderência
+                        </span>
+                    </li>
+
+                    <li><strong>✅Geometria moderna:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            estabilidade e agilidade equilibradas
+                        </span>
+                    </li>
+
+                    <li><strong>✅Peso competitivo:</strong>
+                        <span style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            ideal para treinos e provas de XC
+                        </span>
+                    </li>
+                </ul>
+
+                <hr>
+
+                <!-- ESPECIFICAÇÕES -->
+                <h6 style="font-weight: bold; text-align: center;">ESPECIFICAÇÕES TÉCNICAS</h6>
+                <div class="tabela-especificacoes">
+                    <div><strong>Quadro:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Spark
+                            RC Comp - Tecnologia de Suspensão Integrada - Flex Pivot - Ângulo de direção ajustável -
+                            BB92 - UDH - Carbono HMF</span></div>
+
+                    <div><strong>Suspensão dianteira:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Fox
+                            32 Float Rhythm Grip 3 modos - Offset de 44mm - Espiga cônica - Trava remota no guidão -
+                            120mm de curso</span></div>
+
+                    <div><strong>Amortecedor/shock:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Bloqueio-Trail-Descend
+                            DPS - Ajuste retorno no guidão - T165 x 45 mm - 120mm de curso</span></div>
+
+                    <div><strong>Aros:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            X-30SE - 32 raios - 30mm - Alumínio - Tubeless ready</span></div>
+
+                    <div><strong>Cubos:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Formula
+                            CL-811 dianteiro - Formula CL-148S traseiro</span></div>
+
+                    <div><strong>Eixo dianteiro:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">15x110
+                            mm - Boost</span></div>
+
+                    <div><strong>Eixo traseiro:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">12x14
+                            mm - Boost</span></div>
+
+                    <div><strong>Pneus:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Maxxis
+                            Rekon Race - 29x2.40" - 120 TPI - Dobráveis - EXO - Tubeless ready</span></div>
+
+                    <div><strong>Freios:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            DB4 - Disco - Hidráulico</span></div>
+
+                    <div><strong>Rotores:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            - Dianteiro 180mm - Traseiro 160mm - Centerline</span></div>
+
+                    <div><strong>Guidão:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            Fraser 2.0 XC - 8° - 31,8x740mm - Alumínio</span></div>
+
+                    <div><strong>Manoplas:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            Performance XC, com trava</span></div>
+
+                    <div><strong>Mesa:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            XC 2.0 com sistema de integração de cabos - Inclinação de -12° - 31,8 mm - 1 1/8" -
+                            Alumínio</span></div>
+
+                    <div><strong>Canote do selim:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            Duncan 1.5XC - Retrátil - 31,6 mm</span></div>
+
+                    <div><strong>Selim:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Syncros
+                            Belcarra V2.0 - Trilhos CRMO recortados</span></div>
+
+                    <div><strong>Pedivela:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            Eagle 70 - Coroa única 34 dentes - Transmission DUB - 55 mm CL</span></div>
+
+                    <div><strong>Pedal:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Não
+                            acompanha</span></div>
+
+                    <div><strong>Câmbio traseiro:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            Eagle 70 - 12 velocidades</span></div>
+
+                    <div><strong>Alavancas de câmbio:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            Eagle 70 - 12 velocidades</span></div>
+
+                    <div><strong>Cassete:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            Eagle XS 1270 - Escalonamento 10-52 - 12 Velocidades</span></div>
+
+                    <div><strong>Corrente:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sram
+                            CN Eagle 70 - 12 velocidades</span></div>
+
+                    <div><strong>Peso suportado:</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">130
+                            kg. O peso total inclui a bicicleta, o ciclista, o equipamento e possível bagagem
+                            adicional</span></div>
+
+                    <div><strong>Peso (Aprox.):</strong> <span
+                            style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">12,800
+                            kg</span></div>
+                </div>
+
+                <hr>
+
+                <!-- OBS -->
+                <h4 class="mt-4" style="color: black;">Observações</h4>
+                <p class="obs" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                    ⚠️ A bicicleta é enviada pré-montada. É obrigatória a montagem final por uma oficina
+                    especializada.
+                </p>
+
+                <hr>
+
+                <!-- EMBALAGEM -->
+                <h4 class="mt-4" style="color: black;">Conteúdo da Embalagem</h4>
+                <ul>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">1 unidade -
+                        Bicicleta Scott Spark RC Comp Sram</li>
+                </ul>
+
+                <hr>
+
+                <h4 class="mt-4" style="color: black;">Garantia</h4>
+                <ul>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                        Garantia de cinco anos para o quadro, o período de garantia é reduzido para três anos,
+                        se a
+                        bicicleta Mountain Bike não for sujeita a uma revisão pelo menos uma vez por ano por um
+                        concessionário
+                        Mountain Bike autorizado. 3 meses de garantia para demais peças, componentes e
+                        acessórios
+                    </li>
+                </ul>
+
+                <hr>
+
+                <h4 class="mt-4" style="color: black;">Notas</h4>
+                <h6 style="font-weight: bold;">Produtos sujeitos à conferência e disponibilidade de estoque.</h6>
+                <ul>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                        - Ofertas válidas enquanto durarem os estoques.
+                    </li>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                        - Os preços podem variar de acordo com o tamanho ou cor selecionado.
+                    </li>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                        - Preços, condições e frete são válidos para compras efetuadas neste site, não valendo para loja
+                        física.
+                    </li>
+                    <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                        - As imagens são de caráter ilustrativas e não definem o tamanho real ou exata definição das
+                        suas cores.
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="avaliacoes mt-5">
+
+        <h4 class="mb-4" style="color: black;">Avaliações dos Clientes</h4>
+
+        <!-- RESUMO -->
+        <div class="resumo-avaliacoes mb-4">
+            <h2>4.8 ★</h2>
+            <p>Avaliações mais recentes</p>
+        </div>
+
+        <!-- LISTA DE AVALIAÇÕES -->
+        <div class="lista-avaliacoes">
+
+            <div class="avaliacao_single_mountain_bike">
+                <div class="estrelas_single_mounatin_bike">★★★★★</div>
+                <p class="nome_single_mounatin_bike">Carlos Silva</p>
+                <p class="comentario_single_mounatin_bike">
+                    Bicicleta incrível! Muito leve e perfeita para trilhas. Recomendo demais.
+                </p>
+            </div>
+
+            <div class="avaliacao_single_mountain_bike">
+                <div class="estrelas_single_mounatin_bike">★★★★☆</div>
+                <p class="nome_single_mounatin_bike">Mariana Souza</p>
+                <p class="comentario_single_mounatin_bike">
+                    Muito boa, só achei o preço um pouco alto, mas a qualidade compensa.
+                </p>
+            </div>
+
+            <div class="avaliacao_single_mountain_bike">
+                <div class="estrelas_single_mounatin_bike">★★★★★</div>
+                <p class="nome_single_mounatin_bike">João Pedro</p>
+                <p class="comentario_single_mounatin_bike">
+                    Melhor bike que já tive. Desempenho absurdo!
+                </p>
+            </div>
+
+        </div>
+
+        <button class="btn btn-success mt-3" onclick="abrirAvaliacao()">
+            Deixar uma avaliação
+        </button>
+
+        <div id="formAvaliacao" style="display: none;" class="mt-3">
+
+            <input type="text" id="nome" class="form-control mb-2" placeholder="Seu nome">
+
+            <select id="nota" class="form-control mb-2">
+                <option value="5">5 estrelas</option>
+                <option value="4">4 estrelas</option>
+                <option value="3">3 estrelas</option>
+                <option value="2">2 estrelas</option>
+                <option value="1">1 estrela</option>
+            </select>
+
+            <textarea id="comentario" class="form-control mb-2" placeholder="Seu comentário"></textarea>
+
+            <button class="btn btn-dark w-100" onclick="enviarAvaliacao()">
+                Enviar avaliação
+            </button>
+
+        </div>
+
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <!-- Sobre -->
+                <div class="col-md-4 mb-4">
+                    <h4>🚴 BikeStore</h4>
+                    <p>
+                        Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="col-md-4 mb-4">
+                    <h5>Links rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="suporte.html">Suporte</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-md-4 mb-4">
+                    <h5>Contato</h5>
+                    <p>Email: bikestore@gmail.com</p>
+                    <p>Telefone: (12) 2277-3762</p>
+                    <p>São Paulo - SP</p>
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="bg-light">
+
+            <!-- Rodapé final -->
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 BikeStore - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const miniaturas = document.querySelectorAll(".miniatura");
+        const imgPrincipal = document.getElementById("imgPrincipal");
+
+        miniaturas.forEach(img => {
+            img.addEventListener("click", () => {
+
+                // troca imagem principal
+                imgPrincipal.src = img.src;
+
+                // remove seleção de todas
+                miniaturas.forEach(i => i.classList.remove("ativa"));
+
+                // adiciona na clicada
+                img.classList.add("ativa");
+            });
+        });
+    </script>
+
+    <script>
+        const botao = document.querySelector(".add-carrinho");
+
+        botao.addEventListener("click", () => {
+            const nome = botao.dataset.nome;
+            const preco = botao.dataset.preco;
+
+            let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+
+            carrinho.push({ nome, preco });
+
+            localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+            alert("Produto adicionado ao carrinho!");
+        });
+    </script>
+
+    <script>
+        const container = document.querySelector(".zoom-container");
+        const img = document.getElementById("imgPrincipal");
+
+        container.addEventListener("mousemove", (e) => {
+            const rect = container.getBoundingClientRect();
+
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            const xPercent = (x / rect.width) * 100;
+            const yPercent = (y / rect.height) * 100;
+
+            img.style.transformOrigin = `${xPercent}% ${yPercent}%`;
+            img.style.transform = "scale(2)";
+        });
+
+        container.addEventListener("mouseleave", () => {
+            img.style.transform = "scale(1)";
+        });
+    </script>
+
+</body>
+
+</html>

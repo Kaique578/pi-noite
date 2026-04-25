@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon"
+        href="data:image/svg+xml,&#60;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'&#62;&#60;text x='0' y='14' font-size='16'&#62;&#128693;&#60;/text&#62;&#60;/svg&#62;"
+        type="image/svg+xml">
+
+</head>
+
+<body>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Nome do site -->
+            <a class="navbar-brand fw-bold" href="index.html">🚴 BikeStore</a>
+
+            <!-- Botão para mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto flex-row">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-2"></i>Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">
+                            <i class="bi bi-bicycle me-2"></i>Catálogo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrinho.html">
+                            <i class="bi bi-cart me-2"></i>Carrinho
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">
+                            <i class="bi bi-telephone me-2"></i>Suporte
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- TÍTULO -->
+    <section class="container my-5 text-center">
+        <h1>Nosso Catálogo</h1>
+        <p>Escolha a bike perfeita para você</p>
+    </section>
+
+    <div class="container mb-4 d-flex justify-content-end gap-3">
+
+        <!-- FILTRO -->
+        <select id="filtro" class="form-select w-25">
+            <option value="all">Todas as categorias</option>
+            <option value="mountain">Mountain Bike</option>
+            <option value="speed">Speed</option>
+            <option value="urbana">Urbana</option>
+            <option value="bmx">BMX</option>
+            <option value="eletrica">Elétrica</option>
+        </select>
+
+        <!-- ORDENAÇÃO -->
+        <select id="ordenar" class="form-select w-25">
+            <option value="default">Ordenar por</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+        </select>
+
+    </div>
+
+    <!-- PRODUTOS -->
+    <section class="container mb-5">
+        <div class="row">
+
+            <!-- PRODUTO 1 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="mountain">
+                <div class="card bike-card">
+
+                    <span class="badge-custom promo">Promoção</span>
+                    <span class="badge-desconto">-27%</span>
+
+                    <a href="mountain_bike.html">
+                        <img src="images/Card-Catalogo/IMG-Mountain Bike.jpg" class="card-img-top">
+                    </a>
+
+                    <div class="card-body">
+                        <h5>Bicicleta Scott Spark RC Comp Sram 2026</h5>
+                        <p>Ideal para trilhas</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo">R$ 8.200,00</span>
+                            <h6 class="preco">R$ 6.000,00</h6>
+                        </div>
+                        <a href="mountain_bike.html" class="btn btn-success w-100">Detalhes</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PRODUTO 2 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="mountain">
+                <div class="card bike-card">
+
+                    <span class="badge-custom promo">Promoção</span>
+                    <span class="badge-desconto">-28%</span>
+
+                    <a href="speed_bike_amarela.html">
+                        <img src="images/Card-Catalogo/IMG-Speed Bike 1.jpg" class="card-img-top">
+                    </a>
+
+                    <div class="card-body">
+                        <h5>Bicicleta Oggi Velloce Claris Disc</h5>
+                        <p>Velocidade e leveza para o asfalto.</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo">R$ 6.000,00</span>
+                            <h6 class="preco">R$ 4.300,00</h6>
+                        </div>
+                        <a href="speed_bike_amarela.html" class="btn btn-success w-100">Detalhes</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PRODUTO 3 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="urbana">
+                <div class="card bike-card">
+                    <span class="badge-custom novo">Novo</span>
+                    <span class="badge-desconto_vazio"></span>
+                    <img src="images/Card-Catalogo/IMG-Bike Urbana.jpg">
+                    <div class="card-body">
+                        <h5>Bike Urbana</h5>
+                        <p>Conforto na cidade</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo" style="visibility: hidden;">R$ 0</span>
+                            <h6 class="preco">R$ 2.000,00</h6>
+                        </div>
+                        <button class="btn btn-success w-100">Detalhes</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="bmx">
+                <div class="card bike-card">
+                    <span class="badge-custom novo">Novo</span>
+                    <span class="badge-desconto_vazio"></span>
+                    <img src="images/Card-Catalogo/IMG-BMX Radical.jpg">
+                    <div class="card-body">
+                        <h5>BMX Radical</h5>
+                        <p>Perfeita para manobras</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo" style="visibility: hidden;">R$ 0</span>
+                            <h6 class="preco">R$ 1.500,00</h6>
+                        </div>
+                        <button class="btn btn-success w-100">Detalhes</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="eletrica">
+                <div class="card bike-card">
+
+                    <span class="badge-custom promo">Promoção</span>
+                    <span class="badge-desconto">-14%</span>
+
+                    <img src="images/Card-Catalogo/IMG-Bike Elétrica.jpg">
+                    <div class="card-body">
+                        <h5>Bike Elétrica</h5>
+                        <p>Mais praticidade no dia a dia</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo">R$ 17.400,00</span>
+                            <h6 class="preco">R$ 15.000,00</h6>
+                        </div>
+                        <button class="btn btn-success w-100">Detalhes</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="col-md-4 mb-4 produto" data-categoria="mountain">
+                <div class="card bike-card">
+
+                    <span class="badge-custom top">Mais Vendido</span>
+                    <span class="badge-desconto_vazio"></span>
+
+                    <a href="mountain_bike_azul.html">
+                        <img src="images/Card-Catalogo/IMG-Mountain Bike Azul 1.jpg" class="card-img-top">
+                    </a>
+
+                    <div class="card-body">
+                        <h5>Bicicleta Scott Spark 960 Deore XT Azul</h5>
+                        <p>Ideal para trilhas</p>
+                        <div class="preco-box">
+                            <span class="preco-antigo">R$ 6.300,00</span>
+                            <h6 class="preco">R$ 3.200,00</h6>
+                        </div>
+                        <a href="mountain_bike_azul.html" class="btn btn-success w-100">Detalhes</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <!-- Sobre -->
+                <div class="col-md-4 mb-4">
+                    <h4>🚴 BikeStore</h4>
+                    <p>
+                        Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="col-md-4 mb-4">
+                    <h5>Links rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="suporte.html">Suporte</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-md-4 mb-4">
+                    <h5>Contato</h5>
+                    <p>Email: bikestore@gmail.com</p>
+                    <p>Telefone: (12) 2277-3762</p>
+                    <p>São Paulo - SP</p>
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="bg-light">
+
+            <!-- Rodapé final -->
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 BikeStore - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        const currentPage = window.location.pathname.split("/").pop();
+
+        document.querySelectorAll(".nav-link").forEach(link => {
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+    </script>
+
+    <script>
+        const filtro = document.getElementById("filtro");
+        const ordenar = document.getElementById("ordenar");
+        const container = document.querySelector(".row");
+
+        function atualizarProdutos() {
+            const categoria = filtro.value;
+            let produtos = Array.from(document.querySelectorAll("[data-categoria]"));
+
+            // FILTRAR
+            produtos.forEach(produto => {
+                if (categoria === "all" || produto.dataset.categoria === categoria) {
+                    produto.style.display = "block";
+                } else {
+                    produto.style.display = "none";
+                }
+            });
+
+            // ORDENAR
+            produtos.sort((a, b) => {
+                const precoA = parseFloat(a.querySelector(".preco").innerText.replace("R$", "").replace(".", "").replace(",", "."));
+                const precoB = parseFloat(b.querySelector(".preco").innerText.replace("R$", "").replace(".", "").replace(",", "."));
+
+                if (ordenar.value === "menor") {
+                    return precoA - precoB;
+                } else if (ordenar.value === "maior") {
+                    return precoB - precoA;
+                } else {
+                    return 0;
+                }
+            });
+
+            // REORGANIZAR NA TELA
+            produtos.forEach(produto => container.appendChild(produto));
+        }
+
+        // EVENTOS
+        filtro.addEventListener("change", atualizarProdutos);
+        ordenar.addEventListener("change", atualizarProdutos);
+    </script>
+
+</body>
+
+</html>

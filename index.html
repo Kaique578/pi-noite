@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon"
+        href="data:image/svg+xml,&#60;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'&#62;&#60;text x='0' y='14' font-size='16'&#62;&#128693;&#60;/text&#62;&#60;/svg&#62;"
+        type="image/svg+xml">
+
+</head>
+
+<body>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Nome do site -->
+            <a class="navbar-brand fw-bold" href="index.html">🚴 BikeStore</a>
+
+            <!-- Botão para mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto flex-row">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-2"></i>Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">
+                            <i class="bi bi-bicycle me-2"></i>Catálogo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrinho.html">
+                            <i class="bi bi-cart me-2"></i>Carrinho
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">
+                            <i class="bi bi-telephone me-2"></i>Suporte
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- CAROUSEL / BANNER -->
+    <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="images/Banner-Home/IMG-Banner 1.jpg" class="d-block w-100" alt="Bike 1">
+                <div class="carousel-caption">
+                    <h2>Explore Novos Caminhos</h2>
+                    <p>As melhores bicicletas para você</p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="images/Banner-Home/IMG-Banner 2.jpg" class="d-block w-100" alt="Bike 2">
+                <div class="carousel-caption">
+                    <h2>Velocidade e Performance</h2>
+                    <p>Sinta a adrenalina</p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="images/Banner-Home/IMG-Banner 3.jpg" class="d-block w-100" alt="Bike 3">
+                <div class="carousel-caption">
+                    <h2>Conforto na Cidade</h2>
+                    <p>Perfeita para o dia a dia</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <!-- CARDS -->
+    <section class="container my-5">
+        <div class="row">
+
+            <!-- Card 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card bike-card h-100">
+                    <img src="images/Card-Home/IMG-Card 1.jpg" class="card-img-top" alt="Bike 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Mountain Bike</h5>
+                        <p class="card-text">Perfeita para trilhas e aventuras radicais.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card bike-card h-100">
+                    <img src="images/Card-Home/IMG-Card 2.jpg" class="card-img-top" alt="Bike 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Speed Bike</h5>
+                        <p class="card-text">Velocidade e leveza para o asfalto.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card bike-card h-100">
+                    <img src="images/Card-Home/IMG-Card 3.jpg" class="card-img-top" alt="Bike 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Urbana</h5>
+                        <p class="card-text">Ideal para o dia a dia na cidade.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <img src="https://media.unimedcampinas.com.br/b9fa3254-5c4d-4f60-b3f9-e1a1dbbfa5e4"
+                    class="img-fluid rounded" alt="">
+            </div>
+
+            <div class="col-md-6">
+                <h2>Qualidade que você sente</h2>
+                <p>
+                <p>
+                    Trabalhamos com as melhores bicicletas do mercado, garantindo conforto,
+                    desempenho e durabilidade para qualquer tipo de ciclista. Nossa missão é
+                    oferecer produtos de alta qualidade que proporcionem uma experiência única.
+                </p>
+                </p>
+                <a href="#" class="btn btn-success">Saiba mais</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="vantagens py-5">
+        <div class="container text-center">
+            <h2 class="mb-5">Por que escolher a BikeStore?</h2>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>🚚</h4>
+                        <h5>Entrega Rápida</h5>
+                        <p>Receba sua bike com rapidez e segurança.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>🔧</h4>
+                        <h5>Suporte Técnico</h5>
+                        <p>Equipe pronta para te ajudar sempre.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>💰</h4>
+                        <h5>Melhor Preço</h5>
+                        <p>Qualidade com ótimo custo-benefício.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>🛡️</h4>
+                        <h5>Garantia</h5>
+                        <p>Produtos com garantia e confiança.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>🔄</h4>
+                        <h5>Troca Fácil</h5>
+                        <p>Processo simples e rápido de troca.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="vantagem-box">
+                        <h4>⭐</h4>
+                        <h5>Avaliações Positivas</h5>
+                        <p>Clientes satisfeitos com nossas bikes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="galeria py-5">
+        <div class="container text-center">
+            <h2 class="mb-5">Nossa Galeria</h2>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 1.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 2.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 3.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 4.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 5.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="galeria-img">
+                        <img src="images/Galeria-Home/IMG-Galeria 6.jpg" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="avaliacoes_home py-5">
+        <div class="container text-center">
+            <h2 class="mb-5">O que nossos clientes dizem</h2>
+
+            <div class="row">
+
+                <!-- Avaliação 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="avaliacao-box_home">
+                        <p>"Comprei minha bike aqui e adorei a qualidade! Entrega super rápida."</p>
+                        <h5>⭐ ⭐ ⭐ ⭐ ⭐</h5>
+                        <strong>João Silva</strong>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="avaliacao-box_home">
+                        <p>"Ótimo atendimento e suporte. Recomendo demais a loja!"</p>
+                        <h5>⭐ ⭐ ⭐ ⭐ ⭐</h5>
+                        <strong>Maria Souza</strong>
+                    </div>
+                </div>
+
+                <!-- Avaliação 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="avaliacao-box_home">
+                        <p>"Produtos de excelente qualidade, vale muito a pena."</p>
+                        <h5>⭐ ⭐ ⭐ ⭐ ⭐</h5>
+                        <strong>Carlos Oliveira</strong>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <!-- Sobre -->
+                <div class="col-md-4 mb-4">
+                    <h4>🚴 BikeStore</h4>
+                    <p>
+                        Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="col-md-4 mb-4">
+                    <h5>Links rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="suporte.html">Suporte</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-md-4 mb-4">
+                    <h5>Contato</h5>
+                    <p>Email: bikestore@gmail.com</p>
+                    <p>Telefone: (12) 2277-3762</p>
+                    <p>São Paulo - SP</p>
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="bg-light">
+
+            <!-- Rodapé final -->
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 BikeStore - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const currentPage = window.location.pathname.split("/").pop();
+
+        document.querySelectorAll(".nav-link").forEach(link => {
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+    </script>
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
