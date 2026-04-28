@@ -138,11 +138,13 @@ body {
 /* INICIO DO FOOTER USAR EM TODAS AS PÁGINAS */
 .footer {
   background: linear-gradient(90deg, #000000, #1a1a1a);
+  text-align: center; /* 🔥 resolve o desalinhamento */
 }
 
 .footer h4,
 .footer h5 {
   color: #00ff88;
+  margin-bottom: 15px;
 }
 
 .footer a {
@@ -159,6 +161,15 @@ body {
   margin-bottom: 8px;
 }
 
+.footer ul li {
+  margin-bottom: 6px;
+}
+
+.footer .col-md-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 /* FINAL DO FOOTER USAR EM TODAS AS PÁGINAS */
 
 /* INICIO DAS AVALIAÇÕES DA PÁGINA HOME */
@@ -260,6 +271,21 @@ body {
 }
 
 /* PREÇO GERAL */
+.preco-antigo_single {
+  text-decoration: line-through;
+  color: #888888;
+  font-size: 20px;
+}
+
+/* PREÇO GERAL */
+.preco_single {
+  color: #198754;
+  /* verde */
+  font-weight: bold;
+  font-size: 30px;
+}
+
+/* PREÇO GERAL */
 .preco-box {
   min-height: 60px;
   /* força todos a terem o mesmo espaço */
@@ -334,7 +360,7 @@ body {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 #imgPrincipal {
   width: 100%;
   height: 520px;
@@ -345,7 +371,7 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .miniatura {
   width: 80px;
   height: 80px;
@@ -359,49 +385,49 @@ body {
   transition: all 0.3s ease;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .miniatura:hover {
   border-color: #198754;
   /* verde do site */
   transform: scale(1.05);
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .miniatura.ativa {
   border-color: #198754;
   box-shadow: 0 0 8px rgba(25, 135, 84, 0.5);
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .img-container {
   position: relative;
 }
 
-/* PROMOÇÃO (esquerda) PÁGINA SINGLE MOUNTAIN BIKE */
+/* PROMOÇÃO (esquerda) TODAS AS PÁGINAS SINGLE */
 .img-container .promo {
   position: absolute;
   top: 10px;
   left: 10px;
 }
 
-/* DESCONTO (direita) PÁGINA SINGLE MOUNTAIN BIKE */
+/* DESCONTO (direita) TODAS AS PÁGINAS SINGLE */
 .img-container .badge-desconto {
   position: absolute;
   top: 10px;
   right: 10px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .img-container span {
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .tabela-especificacoes {
   margin-top: 10px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .tabela-especificacoes div {
   background: #f8f9fa;
   padding: 8px;
@@ -409,7 +435,7 @@ body {
   margin-bottom: 6px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .frete-box {
   background: #e9f7ef;
   color: #198754;
@@ -420,59 +446,60 @@ body {
   font-weight: 500;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .parcelamento {
   font-size: 14px;
   color: #555;
   margin-bottom: 10px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .parcelamento strong {
   color: #000;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .detalhes-produto h4 {
   font-weight: bold;
   margin-bottom: 10px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .lista-destaques {
   list-style: none;
   padding: 0;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* TODAS AS PÁGINAS SINGLE */
 .lista-destaques li {
   margin-bottom: 6px;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* PÁGINA SINGLE TODAS */
 .obs {
   background: #fff3cd;
+  width: 48%;
   padding: 10px;
   border-radius: 5px;
   font-size: 14px;
 }
 
 /* PÁGINA SINGLE MOUNTAIN BIKE */
-.avaliacoes {
+.avaliacoes_single_mountain_bike {
   border-top: 1px solid #eee;
   padding: 30px 144px;
   /* 20px nas laterais */
 }
 
 /* PÁGINA SINGLE MOUNTAIN BIKE */
-.resumo-avaliacoes h2 {
+.resumo-avaliacoes_single_mountain_bike h2 {
   font-size: 40px;
   font-weight: bold;
   color: #198754;
 }
 
 /* PÁGINA SINGLE MOUNTAIN BIKE */
-.lista-avaliacoes {
+.lista-avaliacoes_single_mountain_bike {
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -508,7 +535,262 @@ body {
   color: #555;
 }
 
-/* PÁGINA SINGLE MOUNTAIN BIKE */
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.avaliacoes_single_mountain_bike_azul {
+  border-top: 1px solid #eee;
+  padding: 30px 144px;
+  /* 20px nas laterais */
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.resumo-avaliacoes_single_mountain_bike_azul h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.lista-avaliacoes_single_mountain_bike_azul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.avaliacao_single_mountain_bike_azul {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.avaliacao_single_mountain_bike_azul:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.estrelas_single_mountain_bike_azul {
+  color: #ffc107;
+  font-size: 18px;
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.nome_single_mountain_bike_azul {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* PÁGINA SINGLE MOUNTAIN BIKE AZUL */
+.comentario_single_mountain_bike_azul {
+  color: #555;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.avaliacoes_single_bike_passeio_branca {
+  border-top: 1px solid #eee;
+  padding: 30px 144px;
+  /* 20px nas laterais */
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.resumo-avaliacoes_single_bike_passeio_branca h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.lista-avaliacoes_single_bike_passeio_branca {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.avaliacao_single_bike_passeio_branca {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.avaliacao_single_bike_passeio_branca:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.estrelas_single_bike_passeio_branca {
+  color: #ffc107;
+  font-size: 18px;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.nome_single_bike_passeio_branca {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* PÁGINA SINGLE BIKE PASSEIO BRANCA */
+.comentario_single_bike_passeio_branca {
+  color: #555;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.avaliacoes_single_speed_bike_amarela {
+  border-top: 1px solid #eee;
+  padding: 30px 144px;
+  /* 20px nas laterais */
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.resumo-avaliacoes_single_speed_bike_amarela h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.lista-avaliacoes_single_speed_bike_amarela {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.avaliacao_single_speed_bike_amarela {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.avaliacao_single_speed_bike_amarela:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.estrelas_single_speed_bike_amarela {
+  color: #ffc107;
+  font-size: 18px;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.nome_single_speed_bike_amarela {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* PÁGINA SINGLE SPEED BIKE AMARELA */
+.comentario_single_speed_bike_amarela {
+  color: #555;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.avaliacoes_single_speed_bike_laranja {
+  border-top: 1px solid #eee;
+  padding: 30px 144px;
+  /* 20px nas laterais */
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.resumo-avaliacoes_single_speed_bike_laranja h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.lista-avaliacoes_single_speed_bike_laranja {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.avaliacao_single_speed_bike_laranja {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.avaliacao_single_speed_bike_laranja:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.estrelas_single_speed_bike_laranja {
+  color: #ffc107;
+  font-size: 18px;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.nome_single_speed_bike_laranja {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* PÁGINA SINGLE SPEED BIKE LARANJA */
+.comentario_single_speed_bike_laranja {
+  color: #555;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.avaliacoes_single_bike_eletrica_azul {
+  border-top: 1px solid #eee;
+  padding: 30px 144px;
+  /* 20px nas laterais */
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.resumo-avaliacoes_single_bike_eletrica_azul h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.lista-avaliacoes_single_bike_eletrica_azul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.avaliacao_single_bike_eletrica_azul {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.avaliacao_single_bike_eletrica_azul:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.estrelas_single_bike_eletrica_azul {
+  color: #ffc107;
+  font-size: 18px;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.nome_single_bike_eletrica_azul {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* PÁGINA SINGLE BIKE ELÉTRICA AZUL */
+.comentario_single_bike_eletrica_azul {
+  color: #555;
+}
+
+/* TODAS AS PÁGINAS SINGLE */
 .avaliacoes .estrelas {
   color: #ffc107;
   /* amarelo padrão estrela */
@@ -547,3 +829,480 @@ body {
   color: #555;
   font-size: 13px;
 }
+
+/* SOMENTE A PÁGINA DE CATALOGO */
+.btn-voltar_catalago {
+  background: none;
+  border: none;
+  color: #198754;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 22px;
+  display: inline-block;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+/* SOMENTE A PÁGINA DE CATALOGO */
+.btn-voltar_catalago:hover {
+  text-decoration: underline;
+}
+
+/* TODAS AS PÁGINAS SINGLE */
+.btn-voltar_single {
+  font-size: 22px;
+  position: absolute;
+  top: 90px; /* ajusta conforme seu menu */
+  left: 20px;
+  z-index: 999;
+  background: transparent;
+  border: none;
+  color: #198754;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* TODAS AS PÁGINAS SINGLE */
+.btn-voltar_single:hover {
+  text-decoration: underline;
+}
+
+/* PÁGINA DE CATÁLOGO, QUEBRA DE TAMANHO NO NOME DO PRODUTO */
+.card-title_catalogo {
+  font-size: 18px;
+}
+
+/* TODAS AS PÁGINAS SINGLE, QUEBRA DE TAMANHO NO NOME DO PRODUTO */
+.card-title_single {
+  font-size: 30px;
+}
+
+/* PÁGINA DE CATÁLOGO, QUEBRA DE TAMANHO NA DESCRIÇÃO DO PRODUTO */
+.card-description {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.hero-sobre {
+  height: 350px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("images/banner-bike.jpg") center/cover no-repeat;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+/* Título */
+.titulo-hero {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: #000 1px 1px 1px;
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+/* Subtítulo */
+.subtitulo-hero {
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: #000 1px 1px 1px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.hero-sobre {
+  background-image: url("images/Banner-Saiba_Mais/IMG-Banner\ 1.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 450px; /* ajuste como quiser */
+  position: relative;
+}
+
+/* opcional: escurecer para melhorar leitura */
+.hero-sobre::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-sobre .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.btn-voltar_single_saiba_mais {
+  font-size: 22px;
+  position: absolute;
+  text-shadow: #000000 1px 1px 1px;
+  top: 90px; /* ajusta conforme seu menu */
+  left: 20px;
+  z-index: 999;
+  background: transparent;
+  border: none;
+  color: #00ff88;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.btn-voltar_single_saiba_mais:hover {
+  text-decoration: underline;
+}
+
+.texto-historia {
+  color: #555;
+  line-height: 1.6;
+}
+
+.img-historia {
+  border-radius: 12px;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.row.text-center h4 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #198754; /* verde estilo botão */
+}
+
+/* INICIO DO HOVER MISSÃO */
+.card-mvv_missao {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+}
+
+.card-mvv_missao h5 {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.card-mvv_missao p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.card-mvv_missao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-mvv_missao::before {
+  content: "🚀";
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+/* FINAL DO HOVER MISSÃO */
+
+/* INICIO DO HOVER VISÃO */
+.card-mvv_visao {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+}
+
+.card-mvv_visao h5 {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.card-mvv_visao p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.card-mvv_visao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-mvv_visao::before {
+  content: "👁️";
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+/* FINAL DO HOVER VISÃO */
+
+/* INICIO DO HOVER VALORES */
+.card-mvv_valores {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+}
+
+.card-mvv_valores h5 {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.card-mvv_valores p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.card-mvv_valores:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-mvv_valores::before {
+  content: "💚";
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+/* FINAL DO HOVER VALORES */
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.diferencial-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.diferencial-box .icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.diferencial-box p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* PÁGINA SINGLE DE SAIBA MAIS */
+.diferencial-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cta-catalogo {
+  background: #f8f9fa;
+  padding: 40px 20px;
+  border-radius: 12px;
+}
+
+.texto-cta {
+  color: #555;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Botão mais profissional */
+.cta-catalogo .btn {
+  transition: 0.3s ease;
+}
+
+.cta-catalogo .btn:hover {
+  transform: scale(1.05);
+}
+
+/* INICIO DA PÁGINA SINGLE DE SUPORTE */
+.hero-suporte {
+  height: 400px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("images/Banner-Suporte/IMG-Suporte\ 1.jpg") center/cover no-repeat;
+}
+
+/* Título */
+.titulo-hero {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* Subtítulo */
+.subtitulo-hero {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.suporte-box {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.suporte-box:hover {
+  transform: translateY(-5px);
+}
+
+.info-extra {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.suporte-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.suporte-box .icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.suporte-box h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.suporte-box p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Hover 🔥 */
+.suporte-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-color: #198754;
+}
+
+.accordion-button {
+  font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #198754;
+  color: #fff;
+}
+
+.accordion-body {
+  color: #555;
+}
+
+form input,
+form textarea {
+  border-radius: 10px;
+}
+
+form button {
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 500;
+}
+
+form input:focus,
+form textarea:focus {
+  box-shadow: 0 0 5px rgba(25, 135, 84, 0.5);
+  border-color: #198754;
+}
+
+section.bg-light {
+  border-radius: 15px;
+}
+
+section .btn {
+  border-radius: 10px;
+  font-weight: 500;
+}
+/* FINAL DA PÁGINA SINGLE DE SUPORTE */
+
+/* INICIO DA PÁGINA SINGLE DE LOGIN */
+.login-page {
+  height: 100vh;
+}
+
+/* BOX */
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+}
+
+/* INPUT */
+.login-box input {
+  border-radius: 10px;
+}
+
+/* BOTÃO */
+.login-box button {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* LINKS */
+.link {
+  text-decoration: none;
+  color: #198754;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* OLHO SENHA */
+.toggle-senha {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* LADO DIREITO */
+.login-side {
+  background: linear-gradient(135deg, #198754, #145c32);
+}
+
+/* FOCO */
+.login-box input:focus {
+  box-shadow: 0 0 5px rgba(25, 135, 84, 0.5);
+  border-color: #198754;
+}
+
+/* TODAS AS PÁGINAS, 20PX DE ESPAÇO */
+.descricao-produto_20px {
+  padding: 20px 20px; /* 🔥 substitui o <hr> */
+}
+
+/* TODAS AS PÁGINAS, 10PX DE ESPAÇO */
+.descricao-produto_10px {
+  padding: 10px 10px; /* 🔥 substitui o <hr> */
+}
+

@@ -56,6 +56,12 @@
                     </li>
 
                     <li class="nav-item">
+                        <a class="nav-link" href="saiba-mais.html">
+                            <i class="bi bi-info-circle me-2"></i>Saiba Mais
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
                         <a class="nav-link" href="login.html">
                             <i class="bi bi-box-arrow-in-right me-2"></i>Login
                         </a>
@@ -70,14 +76,18 @@
     <!-- MENU / NAVBAR -->
     <nav class="">
         <div class="container mt-5">
+            <button class="btn-voltar_single" onclick="voltarPagina()">
+                ← Voltar
+            </button>
+
             <div class="row">
 
                 <!-- IMAGENS -->
                 <div class="col-md-6">
                     <div class="img-container">
 
-                        <span class="badge-custom top">Mais Vendido</span>
-                        <span class="badge-desconto_vazio"></span>
+                        <span class="badge-custom promo">Promoção</span>
+                        <span class="badge-desconto">-15%</span>
 
                         <div class="zoom-container">
                             <img id="imgPrincipal" src="images/Paginas-Single/IMG-Mountain Bike Azul 1.jpg"
@@ -98,18 +108,18 @@
 
                 <!-- INFORMAÇÕES -->
                 <div class="col-md-6">
-                    <h2>Bicicleta Scott Spark RC Comp Sram 2026</h2>
+                    <h2 class="card-title_single">Bicicleta Scott Spark 960 Deore XT Azul</h2>
                     <p class="text-muted">Ideal para trilhas e aventuras</p>
 
                     <!-- PREÇO -->
                     <div class="preco-box mb-3">
-                        <span class="preco-antigo">R$ 6.300,00
+                        <span class="preco-antigo_single">R$ 17.000,00
                         </span>
-                        <h3 class="preco">R$ 3.200,00</h3>
+                        <h3 class="preco_single">R$ 14.300,00</h3>
                     </div>
                     <div class="parcelamento">
-                        💳 Em até 10x de R$ 600,00 sem juros <br>
-                        <small style="padding: 23px;">ou R$ 5.700,00 à vista (5% de desconto)</small>
+                        💳 Em até 12x de R$ 1.191,67 sem juros <br>
+                        <small style="padding: 23px;">ou R$ 12.155,00 à vista (15% de desconto)</small>
                     </div>
                     <div class="frete-box">
                         🚚 Frete grátis para todo o Brasil <br>
@@ -135,7 +145,7 @@
 
                     <!-- BOTÕES -->
                     <button class="btn btn-success w-100 mb-2 add-carrinho"
-                        data-nome="Bicicleta Scott Spark 960 Deore XT Azul" data-preco="3200">
+                        data-nome="Bicicleta Scott Spark 960 Deore XT Azul" data-preco="14300">
                         Adicionar ao Carrinho
                     </button>
 
@@ -151,8 +161,11 @@
 
                     <!-- DESCRIÇÃO -->
                     <h4 style="color: black;">Descrição do Produto</h4>
+                    <section class="descricao-produto_10px text-center"></section>
                     <h6 style="font-weight: bold; text-align: center;">BICICLETA SCOTT SPARK 960</h6>
-                    <p style="text-align: center;">
+                    <section class="descricao-produto_10px text-center"></section>
+                    <p
+                        style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                         A Scott Spark 960 é uma bicicleta de montanha de alto desempenho concebida para quem busca
                         velocidade, leveza e versatilidade em trilhas cross-country e maratonas. Seu quadro em alumínio
                         Spark Alloy SL com tecnologia de suspensão integrada oferece rigidez e resposta ágil,
@@ -163,9 +176,12 @@
                         confortável.
                     </p>
 
+                    <section class="descricao-produto_20px text-center"></section>
+
                     <h6 style="font-weight: bold; text-align: center;">PARA QUEM QUER VERSATILIDADE E DESEMPENHO
                         COMPETITIVO</h6>
-                    <p style="text-align: center;">
+                    <p
+                        style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                         Equipada com um grupo Shimano XT-Deore de 12 velocidades, o Spark 960 garante trocas precisas e
                         eficientes, aliadas a freios a disco hidráulicos Shimano que asseguram frenagens consistentes. A
                         bicicleta vem montada com pneus Schwalbe Wicked Will 29×2.4" em aros Syncros X-30SE, combinando
@@ -175,63 +191,131 @@
                         competitivo e versatilidade sem compromissos.
                     </p>
 
+                    <section class="descricao-produto_20px text-center"></section>
+
                     <!-- DESTAQUES -->
                     <h6 style="font-weight: bold; text-align: center;">DESTAQUES DA SCOTT SPARK 960</h6>
+                    <section class="descricao-produto_10px text-center"></section>
                     <ul class="lista-destaques">
-                        <div><strong>✅Quadro Spark Alloy SL:</strong> leve, rígido e com suspensão integrada.</div>
-                        <div><strong>✅Sistema TwinLoc:</strong> controle remoto da suspensão em 3 modos.</div>
-                        <div><strong>✅Suspensão 130 mm:</strong> garfo RockShox Judy Silver TK e amortecedor X-Fusion
-                            Nude.</div>
-                        <div><strong>✅Transmissão Shimano Deore/XT 12v:</strong> trocas precisas e ampla relação.</div>
-                        <div><strong>✅Freios hidráulicos Shimano:</strong> frenagem potente e confiável.</div>
-                        <div><strong>✅Rodas 29” Syncros + pneus Schwalbe:</strong> rolagem rápida e ótima tração.</div>
-                        <div><strong>✅Canote retrátil Syncros:</strong> mais controle em descidas técnicas.</div>
+                        <div><strong>✅Quadro Spark Alloy SL:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> leve,
+                                rígido e com suspensão integrada.</span></div>
+                        <div><strong>✅Sistema TwinLoc:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                controle remoto da suspensão em 3 modos.</span></div>
+                        <div><strong>✅Suspensão 130 mm:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> garfo
+                                RockShox Judy Silver TK e amortecedor X-Fusion
+                                Nude.</span></div>
+                        <div><strong>✅Transmissão Shimano Deore/XT 12v:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> trocas
+                                precisas e ampla relação.</span></div>
+                        <div><strong>✅Freios hidráulicos Shimano:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                frenagem potente e confiável.</span></div>
+                        <div><strong>✅Rodas 29” Syncros + pneus Schwalbe:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> rolagem
+                                rápida e ótima tração.</span></div>
+                        <div><strong>✅Canote retrátil Syncros:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> mais
+                                controle em descidas técnicas.</span></div>
                     </ul>
+
+                    <section class="descricao-produto_20px text-center"></section>
 
                     <!-- ESPECIFICAÇÕES -->
                     <h6 style="font-weight: bold; text-align: center;">ESPECIFICAÇÕES TÉCNICAS</h6>
+                    <section class="descricao-produto_10px text-center"></section>
                     <div class="tabela-especificacoes">
-                        <div><strong>Quadro:</strong> Spark 960 - Flex Pivot - Ajuste
-                            de ângulo de direção - 55 mm de
-                            Chainline - Alumínio 6011</div>
-                        <div><strong>Suspensão dianteira:</strong> RockShox Judy Silver Air - Offset 42 mm - Direção
-                            cônica - 130 mm de curso</div>
-                        <div><strong>Amortecedor/shock:</strong> X-Fusion NUDE 5 RLX Trunnion - Com ajuste de
-                            curso/geometria - Ajuste de retorno -
-                            120-80-Lockout de curso</div>
-                        <div><strong>Aros:</strong> Syncros X-30SE - 32 raios - Alumínio - Compatível com tubeless</div>
-                        <div><strong>Cubos:</strong> Formula CL-811 dianteiro - Formula CL-3248M traseiro</div>
-                        <div><strong>Eixo dianteiro:</strong> Formula CL-811 - 15x110 mm - Boost</div>
-                        <div><strong>Eixo traseiro:</strong> Formula CL-3248M - 12x148 mm - Boost</div>
-                        <div><strong>Pneus:</strong> Schwalbe Wicked Will 29x2.40" - Dobráveis - Composto Addix
-                            (dianteiro e traseiro) - Tubeless ready</div>
-                        <div><strong>Freios:</strong> Shimano MT501 - Disc - Hidráulico</div>
-                        <div><strong>Rotores:</strong> Shimano SM-RT54 CL - 180 mm (Dianteiro e Traseiro)</div>
-                        <div><strong>Guidão:</strong> Syncros Fraser 2.0 DC - Mini rise - Back sweep 8° - 760mm -
-                            Alumínio 6061</div>
-                        <div><strong>Manoplas:</strong> Syncros Performance XC - Lock-on</div>
-                        <div><strong>Mesa:</strong> Syncros DC 3.0 - 0° rise - 31.8mm - Alumínio</div>
-                        <div><strong>Canote do selim:</strong> Syncros Duncan Dropper Post - 31.6 mm - Retrátil</div>
-                        <div><strong>Selim:</strong> Syncros Tofino 2.5 Regular</div>
-                        <div><strong>Pedivela:</strong> Shimano FC-MT512-1 - 55 mm CL - Coroa única com 32 dentes - 1
-                            velocidade
+                        <div><strong>Quadro:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Spark
+                                960 - Flex Pivot - Ajuste
+                                de ângulo de direção - 55 mm de
+                                Chainline - Alumínio 6011</span></div>
+                        <div><strong>Suspensão dianteira:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                RockShox Judy Silver Air - Offset 42 mm - Direção
+                                cônica - 130 mm de curso</span></div>
+                        <div><strong>Amortecedor/shock:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                X-Fusion NUDE 5 RLX Trunnion - Com ajuste de
+                                curso/geometria - Ajuste de retorno -
+                                120-80-Lockout de curso</span></div>
+                        <div><strong>Aros:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Syncros
+                                X-30SE - 32 raios - Alumínio - Compatível com tubeless</span></div>
+                        <div><strong>Cubos:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Formula
+                                CL-811 dianteiro - Formula CL-3248M traseiro</span></div>
+                        <div><strong>Eixo dianteiro:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            Formula CL-811 - 15x110 mm - Boost</span></div>
+                        <div><strong>Eixo traseiro:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Formula
+                                CL-3248M - 12x148 mm - Boost</span></div>
+                        <div><strong>Pneus:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Schwalbe Wicked Will 29x2.40" - Dobráveis - Composto Addix
+                                (dianteiro e traseiro) - Tubeless ready</span></div>
+                        <div><strong>Freios:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Shimano
+                                MT501 - Disc - Hidráulico</span></div>
+                        <div><strong>Rotores:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            Shimano SM-RT54 CL - 180 mm (Dianteiro e Traseiro)</span></div>
+                        <div><strong>Guidão:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Syncros
+                                Fraser 2.0 DC - Mini rise - Back sweep 8° - 760mm -
+                                Alumínio 6061</span></div>
+                        <div><strong>Manoplas:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Syncros
+                                Performance XC - Lock-on</span></div>
+                        <div><strong>Mesa:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Syncros
+                                DC 3.0 - 0° rise - 31.8mm - Alumínio</span></div>
+                        <div><strong>Canote do selim:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Syncros
+                                Duncan Dropper Post - 31.6 mm - Retrátil</span></div>
+                        <div><strong>Selim:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            Syncros Tofino 2.5 Regular</span></div>
+                        <div><strong>Pedivela:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Shimano
+                                FC-MT512-1 - 55 mm CL - Coroa única com 32 dentes - 1
+                                velocidade</span>
                         </div>
-                        <div><strong>Pedal:</strong> Não acompanha</div>
-                        <div><strong>Câmbio traseiro:</strong> Shimano XT RD-M8100 - SGS Shadow Plus - 12 velocidades
+                        <div><strong>Pedal:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Não
+                                acompanha</span></div>
+                        <div><strong>Câmbio traseiro:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            Shimano XT RD-M8100 - SGS Shadow Plus - 12 velocidades</span>
                         </div>
-                        <div><strong>Alavancas de câmbio:</strong> Shimano Deore SL-M6100-R - Rapidfire Plus - 12
-                            velocidades</div>
-                        <div><strong>Cassete:</strong> Shimano Deore CS-M6100-12 - Escalonamento 10-51 dentes - 12
-                            velocidades</div>
-                        <div><strong>Corrente:</strong> KMC - 12 velocidades</div>
-                        <div><strong>Peso suportado:</strong> 128 kg, o peso total inclui a bicicleta, o ciclista, o
-                            equipamento e bagagem adicional</div>
-                        <div><strong>Peso (Aprox.):</strong> Aproximadamente 14,950kg (com câmaras).</div>
+                        <div><strong>Alavancas de câmbio:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Shimano
+                                Deore SL-M6100-R - Rapidfire Plus - 12
+                                velocidades</span></div>
+                        <div><strong>Cassete:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            Shimano Deore CS-M6100-12 - Escalonamento 10-51 dentes - 12
+                            velocidades</span></div>
+                        <div><strong>Corrente:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> KMC -
+                                12 velocidades</span></div>
+                        <div><strong>Peso suportado:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> 128 kg,
+                                o peso total inclui a bicicleta, o ciclista, o
+                                equipamento e bagagem adicional</span></div>
+                        <div><strong>Peso (Aprox.):</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Aproximadamente 14,950kg (com câmaras).</span></div>
                     </div>
+
+                    <section class="descricao-produto_10px text-center"></section>
 
                     <!-- OBS -->
                     <h4 class="mt-4" style="color: black;">Observações</h4>
-                    <p class="obs">
+                    <p class="obs" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                         ⚠️ A bicicleta é enviada pré-montada. É obrigatória a montagem final por uma oficina
                         especializada.
                     </p>
@@ -239,12 +323,13 @@
                     <!-- EMBALAGEM -->
                     <h4 class="mt-4" style="color: black;">Conteúdo da Embalagem</h4>
                     <ul>
-                        <li>1 unidade - Bicicleta Scott Spark 960 Deore XT Azul</li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">1 unidade -
+                            Bicicleta Scott Spark 960 Deore XT Azul</li>
                     </ul>
 
                     <h4 class="mt-4" style="color: black;">Garantia</h4>
                     <ul>
-                        <li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                             Garantia de cinco anos para o quadro, o período de garantia é reduzido para três anos, se a
                             bicicleta SCOTT não for sujeita a uma revisão pelo menos uma vez por ano por um
                             concessionário SCOTT autorizado. 3 meses de garantia para demais peças, componentes e
@@ -255,18 +340,18 @@
                     <h4 class="mt-4" style="color: black;">Notas</h4>
                     <h6 style="font-weight: bold;">Produtos sujeitos à conferência e disponibilidade de estoque.</h6>
                     <ul>
-                        <li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                             - Ofertas válidas enquanto durarem os estoques.
                         </li>
-                        <li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                             - Os preços podem variar de acordo com o tamanho ou cor selecionado.
                         </li>
-                        <li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                             - Preços, condições e frete são válidos para compras efetuadas neste site, não valendo para
                             loja
                             física.
                         </li>
-                        <li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
                             - As imagens são de caráter ilustrativas e não definem o tamanho real ou exata definição das
                             suas cores.
                         </li>
@@ -276,40 +361,40 @@
             </div>
     </nav>
 
-    <div class="avaliacoes mt-5">
+    <div class="avaliacoes_single_mountain_bike_azul mt-5">
 
         <h4 class="mb-4">Avaliações dos Clientes</h4>
 
         <!-- RESUMO -->
-        <div class="resumo-avaliacoes mb-4">
+        <div class="resumo-avaliacoes_single_mountain_bike_azul mb-4">
             <h2>4.8 ★</h2>
             <p>Avaliações mais recentes</p>
         </div>
 
         <!-- LISTA DE AVALIAÇÕES -->
-        <div class="lista-avaliacoes">
+        <div class="lista-avaliacoes_single_mountain_bike_azul">
 
-            <div class="avaliacao_single_mountain_bike">
-                <div class="estrelas_single_mounatin_bike">★★★★★</div>
-                <p class="nome_single_mounatin_bike">Carlos Silva</p>
-                <p class="comentario_single_mounatin_bike">
-                    Bicicleta incrível! Muito leve e perfeita para trilhas. Recomendo demais.
+            <div class="avaliacao_single_mountain_bike_azul">
+                <div class="estrelas_single_mountain_bike_azul">★★★★★</div>
+                <p class="nome_single_mountain_bike_azul">Thiago Martins</p>
+                <p class="comentario_single_mountain_bike_azul">
+                    Aguenta qualquer trilha pesada! Suspensão excelente e muita estabilidade em terrenos irregulares.
                 </p>
             </div>
 
-            <div class="avaliacao_single_mountain_bike">
-                <div class="estrelas_single_mounatin_bike">★★★★☆</div>
-                <p class="nome_single_mounatin_bike">Mariana Souza</p>
-                <p class="comentario_single_mounatin_bike">
-                    Muito boa, só achei o preço um pouco alto, mas a qualidade compensa.
+            <div class="avaliacao_single_mountain_bike_azul">
+                <div class="estrelas_single_mountain_bike_azul">★★★★☆</div>
+                <p class="nome_single_mountain_bike_azul">Larissa Mendes</p>
+                <p class="comentario_single_mountain_bike_azul">
+                    Muito boa para trilhas e estradas de terra. Só achei um pouco pesada em subidas mais longas.
                 </p>
             </div>
 
-            <div class="avaliacao_single_mountain_bike">
-                <div class="estrelas_single_mounatin_bike">★★★★★</div>
-                <p class="nome_single_mounatin_bike">João Pedro</p>
-                <p class="comentario_single_mounatin_bike">
-                    Melhor bike que já tive. Desempenho absurdo!
+            <div class="avaliacao_single_mountain_bike_azul">
+                <div class="estrelas_single_mountain_bike_azul">★★★★★</div>
+                <p class="nome_single_mountain_bike_azul">Renato Alves</p>
+                <p class="comentario_single_mountain_bike_azul">
+                    Perfeita para off-road! Passa por pedras e buracos com facilidade e muita segurança.
                 </p>
             </div>
 
@@ -348,31 +433,36 @@
         <div class="container">
             <div class="row">
 
-                <!-- Sobre -->
-                <div class="col-md-4 mb-4">
-                    <h4>🚴 BikeStore</h4>
-                    <p>
-                        Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
-                    </p>
-                </div>
+                <div class="row text-center">
 
-                <!-- Links -->
-                <div class="col-md-4 mb-4">
-                    <h5>Links rápidos</h5>
-                    <ul class="list-unstyled">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="catalogo.html">Catálogo</a></li>
-                        <li><a href="suporte.html">Suporte</a></li>
-                        <li><a href="login.html">Login</a></li>
-                    </ul>
-                </div>
+                    <!-- Sobre -->
+                    <div class="col-md-4 mb-4">
+                        <h4>🚴 BikeStore</h4>
+                        <p>
+                            Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                        </p>
+                    </div>
 
-                <!-- Contato -->
-                <div class="col-md-4 mb-4">
-                    <h5>Contato</h5>
-                    <p>Email: bikestore@gmail.com</p>
-                    <p>Telefone: (12) 2277-3762</p>
-                    <p>São Paulo - SP</p>
+                    <!-- Links -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 🔗 Links rápidos</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="catalogo.html">Catálogo</a></li>
+                            <li><a href="suporte.html">Suporte</a></li>
+                            <li><a href="saiba-mais.html">Saiba Mais</a></li>
+                            <li><a href="login.html">Login</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contato -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 📞 Contato</h5>
+                        <p>Email: bikestore@gmail.com</p>
+                        <p>Telefone: (12) 22776-3762</p>
+                        <p>São Paulo - SP</p>
+                    </div>
+
                 </div>
 
             </div>
@@ -382,7 +472,7 @@
 
             <!-- Rodapé final -->
             <div class="text-center">
-                <p class="mb-0">&copy; 2026 BikeStore - Todos os direitos reservados</p>
+                <p class="mb-0">&copy; 2026 BikeStore. Todos os direitos reservados. | Desenvolvido por Kaique</p>
             </div>
         </div>
     </footer>
@@ -443,6 +533,16 @@
         container.addEventListener("mouseleave", () => {
             img.style.transform = "scale(1)";
         });
+    </script>
+
+    <script>
+        function voltarPagina() {
+            if (document.referrer !== "") {
+                window.history.back();
+            } else {
+                window.location.href = "index.html"; // fallback pra home
+            }
+        }
     </script>
 
 </body>

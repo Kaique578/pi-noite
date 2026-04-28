@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon"
+        href="data:image/svg+xml,&#60;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'&#62;&#60;text x='0' y='14' font-size='16'&#62;&#128693;&#60;/text&#62;&#60;/svg&#62;"
+        type="image/svg+xml">
+
+</head>
+
+<body>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Nome do site -->
+            <a class="navbar-brand fw-bold" href="index.html">🚴 BikeStore</a>
+
+            <!-- Botão para mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto flex-row">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-2"></i>Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">
+                            <i class="bi bi-bicycle me-2"></i>Catálogo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrinho.html">
+                            <i class="bi bi-cart me-2"></i>Carrinho
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">
+                            <i class="bi bi-telephone me-2"></i>Suporte
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="saiba-mais.html">
+                            <i class="bi bi-info-circle me-2"></i>Saiba Mais
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <section class="login-page">
+
+        <div class="container-fluid">
+            <div class="row vh-100">
+
+                <!-- LADO ESQUERDO (FORM) -->
+                <div class="col-md-6 d-flex align-items-center justify-content-center">
+
+                    <div class="login-box">
+
+                        <h2 class="mb-3">Entrar</h2>
+                        <p class="text-muted mb-4">Acesse sua conta para continuar 🚴</p>
+
+                        <form id="formLogin">
+
+                            <input type="email" id="emailLogin" class="form-control mb-3" placeholder="Seu email"
+                                required>
+
+                            <div class="position-relative mb-3">
+                                <input type="password" id="senhaLogin" class="form-control" placeholder="Sua senha"
+                                    required>
+
+                                <span class="toggle-senha" onclick="toggleSenha()">👁</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-3">
+                                <div>
+                                    <input type="checkbox" id="lembrar">
+                                    <label for="lembrar">Lembrar de mim</label>
+                                </div>
+
+                                <a href="#" class="link">Esqueci a senha</a>
+                            </div>
+
+                            <button class="btn btn-success w-100 mb-3">
+                                Entrar
+                            </button>
+
+                        </form>
+
+                        <div class="text-center">
+                            <small>
+                                Não tem conta?
+                                <a href="#" class="link">Criar conta</a>
+                            </small>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <a href="index.html" class="btn btn-outline-secondary w-100">
+                                ← Voltar para loja
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- LADO DIREITO (VISUAL) -->
+                <div class="col-md-6 d-none d-md-flex align-items-center justify-content-center login-side">
+
+                    <div class="text-center text-white">
+                        <h2>Bem-vindo de volta 🚴</h2>
+                        <p>Entre e encontre a bike perfeita para você</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <div class="row text-center">
+
+                    <!-- Sobre -->
+                    <div class="col-md-4 mb-4">
+                        <h4>🚴 BikeStore</h4>
+                        <p>
+                            Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                        </p>
+                    </div>
+
+                    <!-- Links -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 🔗 Links rápidos</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="catalogo.html">Catálogo</a></li>
+                            <li><a href="suporte.html">Suporte</a></li>
+                            <li><a href="saiba-mais.html">Saiba Mais</a></li>
+                            <li><a href="login.html">Login</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contato -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 📞 Contato</h5>
+                        <p>Email: bikestore@gmail.com</p>
+                        <p>Telefone: (12) 22776-3762</p>
+                        <p>São Paulo - SP</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="bg-light">
+
+            <!-- Rodapé final -->
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 BikeStore. Todos os direitos reservados. | Desenvolvido por Kaique</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // MOSTRAR / ESCONDER SENHA
+        function toggleSenha() {
+            const senha = document.getElementById("senhaLogin");
+
+            if (senha.type === "password") {
+                senha.type = "text";
+            } else {
+                senha.type = "password";
+            }
+        }
+
+        // LOGIN FAKE
+        const formLogin = document.getElementById("formLogin");
+
+        formLogin.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById("emailLogin").value;
+            const senha = document.getElementById("senhaLogin").value;
+
+            if (email === "admin@gmail.com" && senha === "123456") {
+
+                Swal.fire({
+                    title: 'Login realizado!',
+                    icon: 'success',
+                    confirmButtonColor: '#198754'
+                }).then(() => {
+                    window.location.href = "index.html";
+                });
+
+            } else {
+                Swal.fire({
+                    title: 'Erro',
+                    text: 'Email ou senha inválidos',
+                    icon: 'error'
+                });
+            }
+        });
+    </script>
+
+    <script>
+        const currentPage = window.location.pathname.split("/").pop();
+
+        document.querySelectorAll(".nav-link").forEach(link => {
+            if (link.getAttribute("href") === currentPage) {
+                link.classList.add("active");
+            }
+        });
+    </script>
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

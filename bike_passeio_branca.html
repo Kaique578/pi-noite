@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon"
+        href="data:image/svg+xml,&#60;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'&#62;&#60;text x='0' y='14' font-size='16'&#62;&#128693;&#60;/text&#62;&#60;/svg&#62;"
+        type="image/svg+xml">
+</head>
+
+<body>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Nome do site -->
+            <a class="navbar-brand fw-bold" href="index.html">🚴 BikeStore</a>
+
+            <!-- Botão para mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto flex-row">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-2"></i>Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">
+                            <i class="bi bi-bicycle me-2"></i>Catálogo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrinho.html">
+                            <i class="bi bi-cart me-2"></i>Carrinho
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">
+                            <i class="bi bi-telephone me-2"></i>Suporte
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="saiba-mais.html">
+                            <i class="bi bi-info-circle me-2"></i>Saiba Mais
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- MENU / NAVBAR -->
+    <nav class="">
+        <div class="container mt-5">
+            <button class="btn-voltar_single" onclick="voltarPagina()">
+                ← Voltar
+            </button>
+
+            <div class="row">
+
+                <!-- IMAGENS -->
+                <div class="col-md-6">
+                    <div class="img-container">
+
+                        <span class="badge-custom novo">Novo</span>
+                        <span class="badge-desconto_vazio"></span>
+
+                        <div class="zoom-container">
+                            <img id="imgPrincipal" src="images/Paginas-Single/IMG-bike_passeio_branca 1.jpg"
+                                class="img-fluid mb-3">
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 1.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 2.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 3.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 4.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 5.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 6.jpg" class="miniatura">
+                        <img src="images/Paginas-Single/IMG-bike_passeio_branca 7.jpg" class="miniatura">
+                    </div>
+                </div>
+
+                <!-- INFORMAÇÕES -->
+                <div class="col-md-6">
+                    <h2 class="card-title_single">Bicicleta NTZ Beach Caiçara Alumínio Aro 26</h2>
+                    <p class="text-muted">Conforto na cidade.</p>
+
+                    <!-- PREÇO -->
+                    <div class="preco-box mb-3">
+                        <span class="preco-antigo_single">
+                        </span>
+                        <h3 class="preco_single">R$ 2.800,00</h3>
+                    </div>
+                    <div class="parcelamento">
+                        💳 Em até 10x de R$ 280,00 sem juros <br>
+                        <small style="padding: 23px;">ou R$ 2.660,00 à vista (5% de desconto)</small>
+                    </div>
+                    <div class="frete-box">
+                        🚚 Frete grátis para todo o Brasil <br>
+                        <small style="padding: 35px;">Entrega entre 5 a 10 dias úteis</small>
+                    </div>
+
+                    <div class="garantia-box mt-3">
+                        🛡️ <strong>Garantia de 12 meses</strong>
+                        <ul class="mb-0 mt-2">
+                            <li>✔ Contra defeitos de fabricação</li>
+                            <li>✔ Suporte especializado</li>
+                            <li>✔ Assistência garantida</li>
+                        </ul>
+                    </div>
+
+                    <hr>
+
+                    <!-- DESCRIÇÃO -->
+                    <p style="text-align: center;">
+                        Confortável, prática e perfeita para pedalar com tranquilidade no dia a dia ou no lazer.
+                    </p>
+
+                    <!-- BOTÕES -->
+                    <button class="btn btn-success w-100 mb-2 add-carrinho"
+                        data-nome="Bicicleta NTZ Beach Caiçara Alumínio Aro 26" data-preco="2800">
+                        Adicionar ao Carrinho
+                    </button>
+
+                    <button class="btn btn-dark w-100">
+                        Comprar Agora
+                    </button>
+
+                </div>
+
+                <!-- ESPECIFICAÇÕES -->
+                <hr>
+                <div class="detalhes-produto mt-5">
+
+                    <!-- DESCRIÇÃO -->
+                    <h4 style="color: black;">Descrição do Produto</h4>
+                    <section class="descricao-produto_10px text-center"></section>
+                    <h6 style="font-weight: bold; text-align: center;">BICICLETA NTZ BEACH CAIÇARA ARO 26</h6>
+                    <section class="descricao-produto_10px text-center"></section>
+                    <p
+                        style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                        Apresentamos a NTZ Beach Caiçara, uma bicicleta que resgata o charme do estilo retrô/vintage com
+                        um toque de modernidade. Ideal para quem adora passeios e deseja aproveitar a cidade ou a praia
+                        com conforto e elegância, essa bicicleta aro 26 oferece uma experiência única.</p>
+
+                    <p
+                        style="text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                        Seu quadro em alumínio proporciona leveza e resistência, enquanto o design clássico, com seu tom
+                        moderno, destaca-se pela beleza e originalidade. Perfeita para quem busca uma opção estilosa
+                        para curtir momentos ao ar livre.</p>
+                        <section class="descricao-produto_20px text-center"></section>
+
+                    <h4 style="font-weight: bold; text-align: center; font-size: 18px;">Características:</h4>
+                    <p style=" text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman'
+                            , serif">- Quadro em alumínio: Leve e resistente, perfeito para passeios urbanos e ao ar
+                        livre.</p>
+                    <p style=" text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman'
+                            , serif">- Sistema de freio contra pedal: Freio integrado no cubo com rosca invertida,
+                        proporcionando praticidade e estilo.</p>
+                    <p style=" text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman'
+                            , serif">- Design retrô/vintage: Um visual atemporal que vai conquistar os olhares por onde
+                        passar.</p>
+                    <p style=" text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman'
+                            , serif">- Rodas aro
+                        26: Tamanho ideal para garantir uma condução confortável e ágil.</p>
+                    <p style=" text-align: center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman'
+                            , serif">Com a NTZ Beach Caiçara, cada passeio se torna uma experiência inesquecível.
+                        Redescubra a alegria de pedalar com a bicicleta que une charme, praticidade e diversão!.</p>
+
+                    <section class="descricao-produto_20px text-center"></section>
+
+                    <!-- ESPECIFICAÇÕES -->
+                    <h6 style="font-weight: bold; text-align: center;">ESPECIFICAÇÕES TÉCNICAS</h6>
+                    <section class="descricao-produto_10px text-center"></section>
+                    <div class="tabela-especificacoes">
+                        <div><strong>Quadro:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                NTZ Caiçara - Aro 26 - Alumínio</span>
+                        </div>
+                        <div><strong>Garfo:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                NTZ - Rígido - Aço</span></div>
+                        <div><strong>Aros:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Vzan Vmaxx SL - 36 raios - Alumínio</span></div>
+                        <div><strong>Cubos:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Aço - Cubo traseiro com rosca invertida para freio "contra pedal"</span></div>
+                        <div><strong>Pneus:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Paco Flame wall - 26x2.125 - Não compatível com tubeless</span></div>
+                        <div><strong>Freios:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                "Contra pedal", conta com cubo traseiro de rosca invertida, um método simples e
+                                eficiente de freio: basta inverter a pedalada para parar a bicicleta</span></div>
+                        <div><strong>Guidão:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Monaco - 22.4mm - Alumínio</span>
+                        </div>
+                        <div><strong>Manoplas:</strong><span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                GTS</span></div>
+                        <div><strong>Mesa:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                TNT Trail - Alumínio</span></div>
+                        <div><strong>Canote do selim:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"></span>
+                            GTS - 27.2mm - Aço</span></div>
+                        <div><strong>Selim:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                GTS Comfort - Trilhos 7x7mm</span></div>
+                        <div><strong>Pedivela:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                NTZ - Coroa única com 46 dentes</span></div>
+                        <div><strong>Pedal:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Plataforma</span></div>
+                        <div><strong>Roda livre:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Cog único com 20 dentes</span></div>
+                        <div><strong>Corrente:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Reforçada</span></div>
+                        <div><strong>Acessórios:</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                Descanso lateral (tripé) e paralamas</span></div>
+                        <div><strong>Peso (Aprox.):</strong> <span
+                                style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                                13,720kg</span></div>
+                    </div>
+
+                    <section class="descricao-produto_10px text-center"></section>
+
+                    <!-- EMBALAGEM -->
+                    <h4 class="mt-4" style="color: black;">Conteúdo da Embalagem</h4>
+                    <ul>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">1
+                            1 unidade - Bicicleta NTZ Beach Caiçara Aro 26</li>
+                    </ul>
+
+                    <h4 class="mt-4" style="color: black;">Garantia</h4>
+                    <ul>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            3 meses contra defeitos de fabricação.
+                        </li>
+                    </ul>
+
+                    <h4 class="mt-4" style="color: black;">Notas</h4>
+                    <h6 style="font-weight: bold;">Produtos sujeitos à conferência e disponibilidade de estoque.
+                    </h6>
+                    <ul>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            - Ofertas válidas enquanto durarem os estoques.
+                        </li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            - Os preços podem variar de acordo com o tamanho ou cor selecionado.
+                        </li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            - Preços, condições e frete são válidos para compras efetuadas neste site, não
+                            valendo para
+                            loja
+                            física.
+                        </li>
+                        <li style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+                            - As imagens são de caráter ilustrativas e não definem o tamanho real ou exata
+                            definição das
+                            suas cores.
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+    </nav>
+
+    <div class="avaliacoes_single_bike_passeio_branca mt-5">
+
+        <h4 class="mb-4" style="color: black;">Avaliações dos Clientes</h4>
+
+        <!-- RESUMO -->
+        <div class="resumo-avaliacoes_single_bike_passeio_branca mb-4">
+            <h2>4.8 ★</h2>
+            <p>Avaliações mais recentes</p>
+        </div>
+
+        <!-- LISTA DE AVALIAÇÕES -->
+        <div class="lista-avaliacoes_single_bike_passeio_branca">
+
+            <div class="avaliacao_single_bike_passeio_branca">
+                <div class="estrelas_single_bike_passeio_branca">★★★★★</div>
+                <p class="nome_single_bike_passeio_branca">Eduardo Lima</p>
+                <p class="comentario_single_bike_passeio_branca">
+                    Perfeita para passeios no parque e ciclovia. Muito confortável e leve de pedalar.
+                </p>
+            </div>
+
+            <div class="avaliacao_single_bike_passeio_branca">
+                <div class="estrelas_single_bike_passeio_branca">★★★★☆</div>
+                <p class="nome_single_bike_passeio_branca">Patrícia Gomes</p>
+                <p class="comentario_single_bike_passeio_branca">
+                    Ótima para uso urbano e lazer. Só poderia ter um banco um pouco mais macio.
+                </p>
+            </div>
+
+            <div class="avaliacao_single_bike_passeio_branca">
+                <div class="estrelas_single_bike_passeio_branca">★★★★★</div>
+                <p class="nome_single_bike_passeio_branca">Marcelo Ribeiro</p>
+                <p class="comentario_single_bike_passeio_branca">
+                    Excelente bike de passeio! Ideal para pedalar tranquilo no dia a dia e relaxar.
+                </p>
+            </div>
+
+        </div>
+
+        <button class="btn btn-success mt-3" onclick="abrirAvaliacao()">
+            Deixar uma avaliação
+        </button>
+
+        <div id="formAvaliacao" style="display: none;" class="mt-3">
+
+            <input type="text" id="nome" class="form-control mb-2" placeholder="Seu nome">
+
+            <select id="nota" class="form-control mb-2">
+                <option value="5">5 estrelas</option>
+                <option value="4">4 estrelas</option>
+                <option value="3">3 estrelas</option>
+                <option value="2">2 estrelas</option>
+                <option value="1">1 estrela</option>
+            </select>
+
+            <textarea id="comentario" class="form-control mb-2" placeholder="Seu comentário"></textarea>
+
+            <button class="btn btn-dark w-100" onclick="enviarAvaliacao()">
+                Enviar avaliação
+            </button>
+
+        </div>
+
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <div class="row text-center">
+
+                    <!-- Sobre -->
+                    <div class="col-md-4 mb-4">
+                        <h4>🚴 BikeStore</h4>
+                        <p>
+                            Sua loja completa de bicicletas, com qualidade, segurança e os melhores preços do mercado.
+                        </p>
+                    </div>
+
+                    <!-- Links -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 🔗 Links rápidos</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="catalogo.html">Catálogo</a></li>
+                            <li><a href="suporte.html">Suporte</a></li>
+                            <li><a href="saiba-mais.html">Saiba Mais</a></li>
+                            <li><a href="login.html">Login</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contato -->
+                    <div class="col-md-4 mb-4">
+                        <h5> 📞 Contato</h5>
+                        <p>Email: bikestore@gmail.com</p>
+                        <p>Telefone: (12) 22776-3762</p>
+                        <p>São Paulo - SP</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="bg-light">
+
+            <!-- Rodapé final -->
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 BikeStore. Todos os direitos reservados. | Desenvolvido por Kaique</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const miniaturas = document.querySelectorAll(".miniatura");
+        const imgPrincipal = document.getElementById("imgPrincipal");
+
+        miniaturas.forEach(img => {
+            img.addEventListener("click", () => {
+
+                // troca imagem principal
+                imgPrincipal.src = img.src;
+
+                // remove seleção de todas
+                miniaturas.forEach(i => i.classList.remove("ativa"));
+
+                // adiciona na clicada
+                img.classList.add("ativa");
+            });
+        });
+    </script>
+
+    <script>
+        const botao = document.querySelector(".add-carrinho");
+
+        botao.addEventListener("click", () => {
+            const nome = botao.dataset.nome;
+            const preco = botao.dataset.preco;
+
+            let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+
+            carrinho.push({ nome, preco });
+
+            localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+            alert("Produto adicionado ao carrinho!");
+        });
+    </script>
+
+    <script>
+        const container = document.querySelector(".zoom-container");
+        const img = document.getElementById("imgPrincipal");
+
+        container.addEventListener("mousemove", (e) => {
+            const rect = container.getBoundingClientRect();
+
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            const xPercent = (x / rect.width) * 100;
+            const yPercent = (y / rect.height) * 100;
+
+            img.style.transformOrigin = `${xPercent}% ${yPercent}%`;
+            img.style.transform = "scale(2)";
+        });
+
+        container.addEventListener("mouseleave", () => {
+            img.style.transform = "scale(1)";
+        });
+    </script>
+
+    <script>
+        function voltarPagina() {
+            if (document.referrer !== "") {
+                window.history.back();
+            } else {
+                window.location.href = "index.html"; // fallback pra home
+            }
+        }
+    </script>
+
+</body>
+
+</html>
